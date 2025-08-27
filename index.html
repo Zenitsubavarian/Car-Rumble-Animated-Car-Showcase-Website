@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car-animated web</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&family=Baumans&family=Bubblegum+Sans&family=Lilita+One&family=Mozilla+Headline:wght@200..700&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Righteous&family=Space+Grotesk:wght@300..700&family=Tomorrow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="nav">
+        <a href="index.html">
+            <img src="car-rumble.png" alt="">
+        </a>
+        <h4>Sports Cars</h4>
+        <h4>Luxury Cars</h4>
+        <h4>SUV & Crossovers</h4>
+        <h4>Electric & Hybrid</h4>
+        <h4>Classics & Vintage</h4>
+    </div>
+    <div id="cursor"></div>
+    <video src="mustang.mp4" autoplay muted loop></video>
+    <div id="main">
+        <div id="page1">
+            <h1>FUEL.THE.PASSION</h1>
+            <h2>WELCOME TO CAR RUMBLE</h2>
+            <p>From sleek sports cars to timeless classics, every ride tells a story. For true car lovers, it’s not just
+                about getting from one place to another — it’s about passion, power, and the thrill of the journey.
+                Whether you crave speed, style, or comfort, your dream drive is waiting for you.</p>
+        </div>
+        <div id="page2">
+            <div id="scroller">
+                <div id="scroller-in">
+                    <h4>Sports Cars</h4>
+                    <h4>Luxury Cars</h4>
+                    <h4>SUV & Crossovers</h4>
+                    <h4>Electric & Hybrid</h4>
+                    <h4>Classics & Vintage</h4>
+                </div>
+                <div id="scroller-in">
+                    <h4>Sports Cars</h4>
+                    <h4>Luxury Cars</h4>
+                    <h4>SUV & Crossovers</h4>
+                    <h4>Electric & Hybrid</h4>
+                    <h4>Classics & Vintage</h4>
+                </div>
+            </div>
+            <div id="about-us">
+                <img src="mikey.jpg" alt="">
+                <div id="about-us-in">
+                    <h3>Overview</h3>
+                    <p>This is a demo web project created for learning and showcasing modern
+                        web design. It's not a dealership — just a space to explore ideas, try out
+                        animations, and enjoy the thrill of cars online.</p>
+                </div>
+                <img src="dodge.jpg" alt="">
+            </div>
+            <div id="card-container">
+                <div class="card" id="card1">
+                    <div class="overlay">
+                        <h4>Ford Mustang</h4>
+                        <p>A true American muscle icon, blending raw power with bold design.
+                            Its V8 engine, sharp lines, and racing stripes make it a head-turner wherever it goes.
+                            Built for speed and passion, the Mustang delivers an unforgettable driving experience.</p>
+                    </div>
+                </div>
+                <div class="card" id="card2">
+                    <div class="overlay1">
+                        <h4>Lamborghini Revuelto</h4>
+                        <p>it delivers staggering speed while embracing modern innovation. Its razor-sharp lines,
+                            aerodynamic body, and futuristic styling make it a true head-turner, embodying the perfect
+                            balance between raw Italian passion and next-generation technology.</p>
+                    </div>
+                </div>
+                <div class="card" id="card3">
+                    <div class="overlay">
+                        <h4>Pagani Huayra</h4>
+                        <p>Built with lightweight carbon fiber and powered by a roaring AMG-sourced V12 engine, it
+                            delivers
+                            unmatched speed and precision. Its signature gullwing doors, sculpted design, and meticulous
+                            details make it not just a car, but a rolling piece of luxury and engineering perfection</p>
+                    </div>
+                </div>
+            </div>
+            <div id="green-div">
+                <img src="L.jpg" alt="">
+                <h3>A showcase of speed, style, and passion for every car enthusiast.
+                    From iconic classics to futuristic supercars, every ride tells a story of power and design.
+                    Built for those who live the thrill of the road, this is where performance meets passion.</h3>
+                <img src="fiddler.jpg" alt="">
+            </div>
+        </div>
+        <div id="page3">
+            <p>From roaring supercars to timeless classics, every machine here reflects passion, power, and design.
+                Whether it’s speed that thrills you, luxury that defines you, or innovation that excites you — this is
+                where every car lover finds their drive.</p>
+                <img id="car1" src="car1.png" alt="">
+                <img id="car2" src="car1.png" alt="">
+        </div>
+        <div id="edits">
+    <video src="blue.mp4" autoplay muted loop></video>
+    <video src="red.mp4" autoplay muted loop></video>
+    <video src="bmw.mp4" autoplay muted loop></video>
+    <video src="Porsche.mp4" autoplay muted loop></video>
+    <video src="morethan.mp4" autoplay muted loop></video>
+    <video src="color.mp4" autoplay muted loop></video>
+</div>
+
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+        integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
